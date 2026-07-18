@@ -1,0 +1,8 @@
+- name: California Assisted Living Waiver County Availability Tracker 2026
+  repository: asafichaki/california-alw-open-data
+  tags:
+      - Healthcare
+      - Open Data
+      - California
+      - Medi-Cal
+      - Senior Care
