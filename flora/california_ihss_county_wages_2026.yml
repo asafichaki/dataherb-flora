@@ -1,0 +1,9 @@
+- name: California IHSS Individual Provider County Wage Rates 2026
+  repository: asafichaki/california-senior-care-rates-open-data
+  tags:
+      - Healthcare
+      - Open Data
+      - California
+      - Medi-Cal
+      - IHSS
+      - Senior Care
