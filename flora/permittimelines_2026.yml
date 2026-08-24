@@ -1,0 +1,9 @@
+- name: Garage-Conversion and ADU Building Permit Timelines for Four U.S. Cities
+  repository: asafichaki/permittimelines
+  tags:
+      - Housing
+      - Building Permits
+      - ADU
+      - Open Government Data
+      - California
+      - Washington
